@@ -1,0 +1,3 @@
+# Firebase admin service account keys
+gaming-backend/secrets/*.json
+
